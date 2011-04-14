@@ -1,3 +1,4 @@
+	<?php
 	function wkt_to_json($wkt) {
 	  $geom = geoPHP::load($wkt,'wkt');
 	  return $geom->out('json');
