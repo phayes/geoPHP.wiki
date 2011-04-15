@@ -1,28 +1,16 @@
 {| {{table}}
 | Function||Description||Returns
-|-
 | out||Outputs the geometry into the specified adapter format. Available formats are wkt, wkb, json, kml, gpx,  google_geocode||String
-|-
 | area||The area of this Polygon (or GeometryCollection), as measured in the spatial reference system of the geometry||Float
-|-
 | boundary||Returns the closure of the combinatorial boundary of this geometric object. ||LinearRing
-|-
 | envelope||The minimum bounding box for this Geometry, returned as a Geometry.||Polygon
-|-
 | getBBox||The minimum bounding box for this Geometry, returned as an array. Also see envelope()||Array
-|-
 | centroid||The mathematical centroid for this geometry as a Point. For polygons, the result is not guaranteed to be interior.||Point
-|-
 | length||The length of this Curve in its associated spatial reference.||Float
-|-
 | y||The y-coordinate value for this Point.||Float
-|-
 | x||The x-coordinate value for this Point.||Float
-|-
 | numGeometries||The number of component geometries in this collection||Integer
-|-
 | geometryN||Returns the geometry N in this collection. Note that the index starts at 1.||Geometry
-|-
 | startPoint ||The start Point of this LineString||Point
 |-
 | endPoint||The end Point of this LineString||Point
