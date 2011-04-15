@@ -56,3 +56,27 @@
 |-
 | 
 |}
+
+'''Aliases'''
+
+{| {{table}}
+| getCentroid || Alias for centroid() || Point
+|-
+| getArea || Alias for area() || Float
+|-
+| getX || Alias for x() || Float
+|-
+| getY || Alias for y() || Float
+|-
+| getGeos || Alias for geos() || GEOSGeometry
+|-
+| getGeomType || Alias for geometryType() || String
+|-
+| getSRID || Alias for SRID() || Integer
+|-
+| asText || Alias for $this->out(\'wkt\') || String
+|-
+| asBinary || Alias for $this->out(\'wkb\') || String
+|-
+| 
+|}
