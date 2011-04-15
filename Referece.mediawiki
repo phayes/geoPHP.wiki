@@ -1,5 +1,6 @@
 == Adapters ==
 === Class Hierarchy ===
+
 * GeoAdapter           Abtract Class
 ** WKT                 Enables reading and writing WKT (Well Known Text)
 ** WKB                 Enables reading and writing WKB (Well Known Binary). This is very fast.
