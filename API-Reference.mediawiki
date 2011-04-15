@@ -172,7 +172,7 @@ Geometries form the heart of the geoPHP library. Once you have loaded your data 
 
 '''Advanced Methods'''
 
-The [[GEOS-php extension|GEOS]] needs to be installed for these functions to be available
+The [[GEOS|GEOS-php extension]] needs to be installed for these functions to be available
 
 {| {{table}}
 | '''Method''' || '''Description''' || '''Returns'''
