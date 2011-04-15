@@ -13,9 +13,9 @@
 {| {{table}}
 | '''Method''' || '''Description''' || '''Returns'''
 |-
-| read|| Read in input (generally a string) and return a Geometry || Geometry
+| read || Read in input (generally a string) and return a Geometry || Geometry
 |-
-| write|| Write out the given geometry into the adapter formater || String
+| write || Write out the given geometry into the adapter formater || String
 |-
 |}
 
