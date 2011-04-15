@@ -21,3 +21,11 @@ The results are number of seconds to complete the operation (lower is better). A
 ### Simple Polygon getBBox x3000
     Without Geos: 0.09908390045166 secs
     With Geos:    0.05712819099426 secs
+
+### Complex Geometry Collection reading WKT into a Geometry x5
+    Without Geos: 11.156386852264 secs
+    With Geos:    7.8141958713531 secs
+
+### Complex Geometry Collection writing WKT x5
+    Without Geos: 13.316060066223 secs
+    With Geos:    2.0791599750519 secs
