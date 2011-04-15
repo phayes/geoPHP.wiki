@@ -1,5 +1,4 @@
 == geoPHP static class ==
-
 geoPHP provides a static class that contains useful utility functions. All methods must be called statically.
 
 === Static Methods ===
