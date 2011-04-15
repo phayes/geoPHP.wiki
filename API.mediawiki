@@ -83,8 +83,73 @@
 | 
 |}
 
+'''Advanced Functions'''
+The GEOS-php extension needs to be installed for these functions to be available
+
+{| {{table}}
+| '''Method''' || '''Description''' || '''Returns'''
+|-
+| geos || Return a GEOSGeometry object representing this geometry || GEOSGeometry
+|-
+| setGeos || Set a GEOSGeometry object representing this geometry || NULL
+|-
+| pointOnSurface || A Point guaranteed to be within a polygon || Point
+|-
+| equals || Returns 1 (TRUE) if this geometry is “spatially equal” to another Geometry || Boolean
+|-
+| equalsExact || Returns 1 (TRUE) if this gemometric object is exactly the same as another object, including the ordering of component parts || Boolean
+|-
+| relate || Returns 1 (TRUE) if this geometric object is spatially related to anotherGeometry by testing for intersections between the interior, boundary and exterior of the two geometric objects as specified by the values in the intersectionPatternMatrix. This returns FALSE if all the tested intersections are empty except exterior (this) intersect exterior (another). || Boolean
+|-
+| checkValidity ||  || Boolean
+|-
+| isSimple || Returns 1 (TRUE) if this geometry does not pass through the same point in space more than once || Boolean
+|-
+| project || Project the geometry from from one SRID to another || Geometry
+|-
+| buffer || Returns a geometric object that represents all Points whose distance from this geometric object is less than or equal to distance. Calculations are in the spatial reference system of this geometric object. Because of the limitations of linear interpolation, there will often be some relatively small error in this distance, but it should be near the resolution of the coordinates used. || Geometry
+|-
+| intersection || Returns a geometric object that represents the Point set intersection of this geometric object with anotherGeometry. See http://en.wikipedia.org/wiki/Intersection_(set_theory) || Geometry
+|-
+| convexHull || Returns a geometric object that represents the convex hull of this geometric object. See http://en.wikipedia.org/wiki/Convex_hull || Geometry
+|-
+| difference || Returns a geometric object that represents the Point set difference of this geometric object with anotherGeometry. || Geometry
+|-
+| symDifference || Returns a geometric object that represents the Point set symmetric difference of this geometric object with another Geometry. See http://en.wikipedia.org/wiki/Symmetric_difference || Geometry
+|-
+| union || Returns a geometric object that represents the Point set union of this geometric object with anotherGeometry. See http://en.wikipedia.org/wiki/Union_(set_theory) || Geometry
+|-
+| simplify || Simplify the geometry || Geometry
+|-
+| disjoint || Returns 1 (TRUE) if this geometric object is “spatially disjoint” from another Geometry. || Boolean
+|-
+| touches || Returns 1 (TRUE) if this geometric object “spatially touches” another Geometry. || Boolean
+|-
+| intersects || Returns 1 (TRUE) if this geometric object “spatially intersects” another Geometry. || Boolean
+|-
+| crosses || Returns 1 (TRUE) if this geometric object “spatially crosses? another Geometry. || Boolean
+|-
+| within || Returns 1 (TRUE) if this geometric object is “spatially within” another Geometry. || Boolean
+|-
+| contains || Returns 1 (TRUE) if this geometric object “spatially contains” another Geometry. || Boolean
+|-
+| overlaps || Returns 1 (TRUE) if this geometric object “spatially overlaps” another Geometry. || Boolean
+|-
+| covers || Alias for contains() || Boolean
+|-
+| coveredBy || Alias for within() || Boolean
+|-
+| distance || Returns the shortest distance between any two Points in the two geometric objects as calculated in the spatial reference system of this geometric object. Because the geometries are closed, it is possible to find a point on each geometric object involved, such that the distance between these 2 points is the returned distance between their geometric objects. || Float
+|-
+| hausdorffDistance || See http://en.wikipedia.org/wiki/Hausdorff_distance || Float
+|-
+| 
+|}
+
+
 
 '''Placeholders'''
+These methods are part of the specification, but are not really supported by geoPHP.
 
 {| {{table}}
 | '''Method''' || '''Description''' || '''Returns'''
