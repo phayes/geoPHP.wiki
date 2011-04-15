@@ -21,6 +21,7 @@
 
 == Geometries ==
 === Class Hierarchy ===
+
     - Geometry          
       - Point              
       - Collection
