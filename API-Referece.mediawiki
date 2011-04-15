@@ -23,6 +23,9 @@ Adapters are responsible for getting data in and out of geoPHP Geometries. Gener
 |}
 
 == Geometries ==
+
+Geometries form the heart of the geoPHP library. Once you have loaded your data into a Geometry object, you have access to all the various methods detailed below for doing conversions, transformations, and operations. While generally you would use an adapter to get a Geometry object, they can also be built by hand. See the constructor methods in the classes to see how to do this.
+
 === Class Hierarchy ===
 
     - Geometry          
