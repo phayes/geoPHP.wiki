@@ -1,13 +1,27 @@
 == Adapters ==
 === Class Hierarchy ===
 
-* GeoAdapter           Abtract Class
+* GeoAdapter           
 ** WKT                 Enables reading and writing WKT (Well Known Text)
 ** WKB                 Enables reading and writing WKB (Well Known Binary). This is very fast.
 ** GeoJSON             Enables reading and writing GeoJSON
 ** KML                 Enables reading and writing KML (Google Earth)
 ** GoogleGeocode       Enables geocoding and reverse-geocoding via google geocoding API
 ** GPX                 Enables reading and writing GPX (from handheld GPS devices)
+
+{|
+| GeoAdapter
+| Abtract Class
+|-
+| +WKT
+| +Enables reading and writing WKT (Well Known Text)
+|-
+| +Bread
+| +Pie
+|-
+| +Butter
+| +Ice cream 
+|}
 
 === Methods ===
 {| {{table}}
