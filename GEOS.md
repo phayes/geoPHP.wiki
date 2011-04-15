@@ -4,7 +4,7 @@ You can learn more about GEOS on it's website at <http://trac.osgeo.org/geos>
 
 Integration
 -----------
-You don't need to do anything special to integrate GEOS, just install it. However, if you want to make use special GEOS functions that are *not* part of OpenGIS Standard (there aren't many), then you need to call them explicitly. Lucky for you, this is easy to do. Example:
+You don't need to do anything special to integrate GEOS, just install it. However, if you want to make use of special GEOS functions that are *not* part of OpenGIS Standard (there aren't many), then you need to call them explicitly. Lucky for you, this is easy to do. Example:
 
     $geos_geom = $foo->geos();
     $geos_result = $bar->geos()->relateBoundaryNodeRule($geos_geom);
