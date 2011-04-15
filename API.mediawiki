@@ -60,6 +60,8 @@
 '''Aliases'''
 
 {| {{table}}
+| '''Function''' || '''Description''' || '''Returns'''
+|-
 | getCentroid || Alias for centroid() || Point
 |-
 | getArea || Alias for area() || Float
