@@ -117,9 +117,9 @@ Geometries form the heart of the geoPHP library. Once you have loaded your data 
 |-
 | getSRID || Alias for SRID() || Integer
 |-
-| asText || Alias for $this->out(\'wkt\') || String
+| asText || Alias for $this->out('wkt') || String
 |-
-| asBinary || Alias for $this->out(\'wkb\') || String
+| asBinary || Alias for $this->out('wkb') || String
 |-
 |}
 
