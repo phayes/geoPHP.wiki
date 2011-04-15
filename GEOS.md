@@ -18,6 +18,6 @@ Installation
 
 To install GEOS with it's PHP extension, you need to compile it from source. This may sound scary, but it's really quite easy! Various instructions on installing GEOS (with the requisite PHP extension) can be found here:
 
- * http://crischan.net/blog/10/
- * http://trac.osgeo.org/geos/wiki/BuildingOnUnixWithAutotools
- * http://trac.osgeo.org/geos/wiki/BuildingOnUnixWithCMake
+ * <http://crischan.net/blog/10/>
+ * <http://trac.osgeo.org/geos/wiki/BuildingOnUnixWithAutotools>
+ * <http://trac.osgeo.org/geos/wiki/BuildingOnUnixWithCMake>
