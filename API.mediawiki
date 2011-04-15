@@ -1,4 +1,4 @@
-'''Common Functions'''
+'''Common Methods'''
 {| {{table}}
 | '''Method''' || '''Description''' || '''Returns'''
 |-
@@ -83,7 +83,7 @@
 | 
 |}
 
-'''Advanced Functions'''
+'''Advanced Methods'''
 The GEOS-php extension needs to be installed for these functions to be available
 
 {| {{table}}
