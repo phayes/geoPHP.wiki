@@ -1,6 +1,6 @@
 == Adapters ==
 
-Adapters are responsible for getting data in and out of geoPHP Geometries. Generally you will use an adapter to load data into a geoPHP geometry, do various manipulations on the geometry, then use another adapter to write it out to another format. You can also use adapters by themselves to simply do conversion from one format to another (See [[Example-format-converter]] for an example of this).
+Adapters are responsible for getting data in and out of geoPHP Geometries. Generally you will use an adapter to load data into a geoPHP geometry, do various manipulations on the geometry, then use another adapter to write it out to another format. You can also use adapters by themselves to simply do conversion from one format to another (See [[example-format-converter]] for an example of this).
 
 === Class Hierarchy ===
 
