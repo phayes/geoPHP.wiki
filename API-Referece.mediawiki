@@ -2,10 +2,26 @@
 
 geoPHP provides a static class that contains useful utility functions. All methods must be called statically, for example:
 
-    $point = geoPHP::load('POINT(10 10)','wkt');
+    $geometry= geoPHP::load('POINT(10 10)','wkt');
     $version = geoPHP::version();
 
-
+=== Static Methods ===
+{| {{table}}
+| '''Method''' || '''Description''' || '''Returns'''
+|-
+| version||Provides the current geoPHP version. Useful if you need to check compatablity||Numeric String
+|-
+| load||Load from an adapter format (like wkt) into a geometry. The first argument is the data, the second one is the format of the data (\'wkt\',\'wkb\',\'json\',\'kml\',\'gpx\',\'google_geocode\'). All additional arguments are passed along to the read method of the relevant adapter||Geometry
+|-
+| getAdapterMap||Get a list of adapters as an array keyed by the value that should be passed to geoPHP::load||Array
+|-
+| geometryList||List all geometry types||Array
+|-
+| geosToGeometry||Given a GEOSGeometry, get a geoPHP geometry||Geometry
+|-
+| geometryReduce||Reduce a geometry, or an array of geometries, into their \'lowest\' available common geometry. For example a GeometryCollection of only points will become a MultiPoint, while a multi-point containing a single point will return a point. An array of geometries can be passed and they will be compiled into a single geometry.||Geometry
+|-
+|}
 
 == Adapters ==
 
