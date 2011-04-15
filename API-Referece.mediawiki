@@ -11,7 +11,7 @@ geoPHP provides a static class that contains useful utility functions. All metho
 |-
 | version || Provides the current geoPHP version. Useful if you need to check compatablity || Numeric String
 |-
-| load || Load from an adapter format (like wkt) into a geometry. The first argument is the data, the second one is the format of the data (\'wkt\',\'wkb\',\'json\',\'kml\',\'gpx\',\'google_geocode\'). All additional arguments are passed along to the read method of the relevant adapter||Geometry
+| load || Load from an adapter format (like wkt) into a geometry. The first argument is the data, the second one is the format of the data ('wkt','wkb','json','kml','gpx','google_geocode'). All additional arguments are passed along to the read method of the relevant adapter||Geometry
 |-
 | getAdapterMap || Get a list of adapters as an array keyed by the value that should be passed to geoPHP::load || Array
 |-
