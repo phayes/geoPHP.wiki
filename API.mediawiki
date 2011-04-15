@@ -82,3 +82,24 @@
 |-
 | 
 |}
+
+
+'''Static Functions'''
+
+{| {{table}}
+| hasZ || returns FALSE. geoPHP does not support Z values at the moment. || Boolean
+|-
+| is3D || returns FALSE. geoPHP does not support 3D geometries at the moment. || Boolean
+|-
+| isMeasured || returns FALSE. geoPHP does not yet support M values || Boolean
+|-
+| isEmpty || returns FALSE. geoPHP does not yet support empty geometries || Boolean
+|-
+| coordinateDimension || returns 2. geoPHP only supports 2-dimentional space || Integer
+|-
+| z || returns NULL. geoPHP does not support Z values at the moment || NULL
+|-
+| m || returns NULL. geoPHP does not support M values || NULL
+|-
+| 
+|}
