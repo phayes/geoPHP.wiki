@@ -19,6 +19,20 @@
 |-
 |}
 
+== Geometries ==
+=== Class Hierarchy ===
+    - Geometry          
+      - Point              
+      - Collection
+        - LineString
+          - LinearRing
+        - MultiLineString
+        - MultiPoint
+        - MultiPolygon
+        - Polygon
+        - GeometryCollection
+
+=== Methods ===
 '''Common Methods'''
 {| {{table}}
 | '''Method''' || '''Description''' || '''Returns'''
