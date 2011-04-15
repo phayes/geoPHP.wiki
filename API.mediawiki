@@ -84,6 +84,7 @@
 |}
 
 '''Advanced Methods'''
+
 The GEOS-php extension needs to be installed for these functions to be available
 
 {| {{table}}
@@ -149,6 +150,7 @@ The GEOS-php extension needs to be installed for these functions to be available
 
 
 '''Placeholders'''
+
 These methods are part of the specification, but are not really supported by geoPHP.
 
 {| {{table}}
