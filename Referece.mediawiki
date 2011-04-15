@@ -17,7 +17,6 @@
 |-
 | write|| Write out the given geometry into the adapter formater || String
 |-
-| 
 |}
 
 '''Common Methods'''
