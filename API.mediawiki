@@ -30,7 +30,7 @@
 |-
 | isRing || Returns 1 (TRUE) if this Curve is closed() and this Curve isSimple(). || Boolean
 |-
-| isClosed || Returns 1 (TRUE) if this Curve is closed [StartPoint() == EndPoint()]. || Boolean
+| isClosed || Returns 1 (TRUE) if this Curve is closed. StartPoint() == EndPoint(). || Boolean
 |-
 | numPoints || The number of Points in this LineString || Integer
 |-
