@@ -1,0 +1,59 @@
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''Function'''
+| align="center" style="background:#f0f0f0;"|'''Description'''
+| align="center" style="background:#f0f0f0;"|'''Returns'''
+|-
+| out||Outputs the geometry into the specified adapter format. Available formats are wkt, wkb, json, kml, gpx,  google_geocode||String
+|-
+| area||The area of this Polygon (or GeometryCollection), as measured in the spatial reference system of the geometry||Float
+|-
+| boundary||Returns the closure of the combinatorial boundary of this geometric object. ||LinearRing
+|-
+| envelope||The minimum bounding box for this Geometry, returned as a Geometry.||Polygon
+|-
+| getBBox||The minimum bounding box for this Geometry, returned as an array. Also see envelope()||Array
+|-
+| centroid||The mathematical centroid for this geometry as a Point. For polygons, the result is not guaranteed to be interior.||Point
+|-
+| length||The length of this Curve in its associated spatial reference.||Float
+|-
+| y||The y-coordinate value for this Point.||Float
+|-
+| x||The x-coordinate value for this Point.||Float
+|-
+| numGeometries||The number of component geometries in this collection||Integer
+|-
+| geometryN||Returns the geometry N in this collection. Note that the index starts at 1.||Geometry
+|-
+| startPoint ||The start Point of this LineString||Point
+|-
+| endPoint||The end Point of this LineString||Point
+|-
+| isRing||Returns 1 (TRUE) if this Curve is closed() and this Curve isSimple().||Boolean
+|-
+| isClosed||Returns 1 (TRUE) if this Curve is closed [StartPoint() == EndPoint()].||Boolean
+|-
+| numPoints||The number of Points in this LineString||Integer
+|-
+| pointN||Returns the specified Point N in this LineString. Note that the index starts at 1.||Point
+|-
+| exteriorRing||Returns the exterior ring of this Polygon.||LineString
+|-
+| numInteriorRings||Returns the number of interior rings in this Polygon.||Integer
+|-
+| interiorRingN||Returns the Nth interior ring for this Polygon as a LineString. Note that the index starts at 1.||LineString
+|-
+| dimension||The inherent dimension of this geometric object. In non-homogeneous collections, this will return the largest topological dimension of the contained objects.||Integer
+|-
+| geometryType||Returns the name of the instantiable subtype of Geometry of which this geometric object is an instantiable member. The name of the subtype of Geometry is returned as a string.||String
+|-
+| SRID||Returns the Spatial Reference System ID for this geometric object.||integer
+|-
+| setSRID||Set the Spatial Reference System ID for this geometric object.||NULL
+|-
+| getCoordinates||An accessor method which recursively calls itself to build the coordinates array||Array
+|-
+| getGeoInterface||Get the geometryType and Coordinates as an array||Array
+|-
+| 
+|}
