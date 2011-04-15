@@ -1,3 +1,12 @@
+== geoPHP static class ==
+
+geoPHP provides a static class that contains useful utility functions. All methods must be called statically, for example:
+
+    $point = geoPHP::load('POINT(10 10)','wkt');
+    $version = geoPHP::version();
+
+
+
 == Adapters ==
 
 Adapters are responsible for getting data in and out of geoPHP Geometries. Generally you will use an adapter to load data into a geoPHP geometry, do various manipulations on the geometry, then use another adapter to write it out to another (or the same) format. You can also use adapters by themselves to simply do conversion from one format to another (See [[example-format-converter]] for an example of this).
