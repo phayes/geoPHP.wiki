@@ -1,5 +1,6 @@
+'''Common Functions'''
 {| {{table}}
-| Function || Description || Returns
+| '''Function''' || '''Description''' || '''Returns'''
 |-
 | out || Outputs the geometry into the specified adapter format. Available formats are wkt, wkb, json, kml, gpx,  google_geocode || String
 |-
