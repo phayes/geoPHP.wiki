@@ -2,8 +2,8 @@
 
 geoPHP provides a static class that contains useful utility functions. All methods must be called statically, for example:
 
-    $geometry= geoPHP::load('POINT(10 10)','wkt');
-    $version = geoPHP::version();
+    $geometry = geoPHP::load('MULTILINESTRING((10 10,20 20,10 40))','wkt');
+    $reduced_geometry = geoPHP::reduce($geometry);
 
 === Static Methods ===
 {| {{table}}
