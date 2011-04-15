@@ -1,6 +1,6 @@
 '''Common Functions'''
 {| {{table}}
-| '''Function''' || '''Description''' || '''Returns'''
+| '''Method''' || '''Description''' || '''Returns'''
 |-
 | out || Outputs the geometry into the specified adapter format. Available formats are ''wkt'', ''wkb'', ''json'', ''kml'', ''gpx'',  ''google_geocode'' || String
 |-
@@ -60,7 +60,7 @@
 '''Aliases'''
 
 {| {{table}}
-| '''Function''' || '''Description''' || '''Returns'''
+| '''Method''' || '''Description''' || '''Returns'''
 |-
 | getCentroid || Alias for centroid() || Point
 |-
@@ -84,9 +84,11 @@
 |}
 
 
-'''Static Functions'''
+'''Placeholders'''
 
 {| {{table}}
+| '''Method''' || '''Description''' || '''Returns'''
+|-
 | hasZ || returns FALSE. geoPHP does not support Z values at the moment. || Boolean
 |-
 | is3D || returns FALSE. geoPHP does not support 3D geometries at the moment. || Boolean
