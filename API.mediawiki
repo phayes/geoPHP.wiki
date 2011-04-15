@@ -2,7 +2,7 @@
 {| {{table}}
 | '''Function''' || '''Description''' || '''Returns'''
 |-
-| out || Outputs the geometry into the specified adapter format. Available formats are wkt, wkb, json, kml, gpx,  google_geocode || String
+| out || Outputs the geometry into the specified adapter format. Available formats are ''wkt'', ''wkb'', ''json'', ''kml'', ''gpx'',  ''google_geocode'' || String
 |-
 | area || The area of this Polygon (or GeometryCollection), as measured in the spatial reference system of the geometry || Float
 |-
