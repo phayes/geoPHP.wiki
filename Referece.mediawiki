@@ -1,3 +1,24 @@
+== Adapters ==
+=== Class Hierarchy ===
+* GeoAdapter           Abtract Class
+** WKT                 Enables reading and writing WKT (Well Known Text)
+** WKB                 Enables reading and writing WKB (Well Known Binary). This is very fast.
+** GeoJSON             Enables reading and writing GeoJSON
+** KML                 Enables reading and writing KML (Google Earth)
+** GoogleGeocode       Enables geocoding and reverse-geocoding via google geocoding API
+** GPX                 Enables reading and writing GPX (from handheld GPS devices)
+
+=== Methods ===
+{| {{table}}
+| '''Method''' || '''Description''' || '''Returns'''
+|-
+| read|| Read in input (generally a string) and return a Geometry || Geometry
+|-
+| write|| Write out the given geometry into the adapter formater || String
+|-
+| 
+|}
+
 '''Common Methods'''
 {| {{table}}
 | '''Method''' || '''Description''' || '''Returns'''
