@@ -54,7 +54,12 @@ Adapters are responsible for getting data in and out of geoPHP Geometries. Gener
 
 == Geometries ==
 
-Geometries form the heart of the geoPHP library. Once you have loaded your data into a Geometry object, you have access to all the various methods detailed below for doing conversions, transformations, and operations. While generally you would use an adapter to get a Geometry object, they can also be built by hand. See the constructor methods in the classes to see how to do this. GEOS-php extension needs to be installed in order to use some of the advanced methods (detailed below).
+Geometries form the heart of the geoPHP library. Once you have loaded your data into a Geometry object, you have access to all the various methods detailed below for doing conversions, transformations, and operations. While generally you would use an adapter to get a Geometry object, they can also be built by hand. See the constructor methods in the classes to see how to do this. GEOS-php extension needs to be installed in order to use some of the advanced methods (detailed below). Example:
+
+    $poly1 = $geoPHP::load('POLYGON((30 10,10 20,20 40,40 40,30 10))');
+    $poly2 = $geoPHP::load('POLYGON((35 10,10 20,15 40,45 45,35 10),(20 30, 35 35, 30 20, 20 30))');
+    $combined_poly = $poly1->union($poly2);
+    $kml = $combined_poly->out('kml');
 
 === Class Hierarchy ===
 
