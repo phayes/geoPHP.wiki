@@ -25,7 +25,12 @@ geoPHP provides a static class that contains useful utility functions. All metho
 
 == Adapters ==
 
-Adapters are responsible for getting data in and out of geoPHP Geometries. Generally you will use an adapter to load data into a geoPHP geometry, do various manipulations on the geometry, then use another adapter to write it out to another (or the same) format. You can also use adapters by themselves to simply do conversion from one format to another (See [[example-format-converter]] for an example of this).
+Adapters are responsible for getting data in and out of geoPHP Geometries. Generally you will use an adapter to load data into a geoPHP geometry, do various manipulations on the geometry, then use another adapter to write it out to another (or the same) format. You can also use adapters by themselves to simply do conversion from one format to another (See [[example-format-converter]] for an example of this). Adapters should be instantiated and not called statically. For example:
+
+    $wkb_reader = new WKB();
+    $geometry = $wkb_reader->read('0101000000000000000000f03f000000000000f03f',TRUE);
+    $wkt_writer = new wkt();
+    $wkt = $wkt_writer->write($geometry);
 
 === Class Hierarchy ===
 
