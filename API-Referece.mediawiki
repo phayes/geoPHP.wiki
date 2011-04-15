@@ -24,7 +24,6 @@ geoPHP provides a static class that contains useful utility functions. All metho
     $reduced_geometry = geoPHP::reduce($geometry);
 
 == Adapters ==
-
 Adapters are responsible for getting data in and out of geoPHP Geometries. Generally you will use an adapter to load data into a geoPHP geometry, do various manipulations on the geometry, then use another adapter to write it out to another (or the same) format. You can also use adapters by themselves to simply do conversion from one format to another (See [[example-format-converter]] for an example of this). Adapters should be instantiated and not called statically.
 
 === Class Hierarchy ===
@@ -55,7 +54,6 @@ Adapters are responsible for getting data in and out of geoPHP Geometries. Gener
     $wkt = $wkt_writer->write($geometry);
 
 == Geometries ==
-
 Geometries form the heart of the geoPHP library. Once you have loaded your data into a Geometry object, you have access to all the various methods detailed below for doing conversions, transformations, and operations. While generally you would use an adapter to get a Geometry object, they can also be built by hand. See the constructor methods in the classes to see how to do this. GEOS-php extension needs to be installed in order to use some of the advanced methods (detailed below). 
 
 === Class Hierarchy ===
