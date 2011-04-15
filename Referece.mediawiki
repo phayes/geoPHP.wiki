@@ -75,7 +75,6 @@
 |-
 | getGeoInterface || Get the geometryType and Coordinates as an array || Array
 |-
-| 
 |}
 
 '''Aliases'''
@@ -101,7 +100,6 @@
 |-
 | asBinary || Alias for $this->out(\'wkb\') || String
 |-
-| 
 |}
 
 '''Advanced Methods'''
@@ -165,7 +163,6 @@ The GEOS-php extension needs to be installed for these functions to be available
 |-
 | hausdorffDistance || See http://en.wikipedia.org/wiki/Hausdorff_distance || Float
 |-
-| 
 |}
 
 
@@ -191,5 +188,4 @@ These methods are part of the specification, but are not really supported by geo
 |-
 | m || returns NULL. geoPHP does not support M values || NULL
 |-
-| 
 |}
