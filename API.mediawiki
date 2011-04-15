@@ -1,7 +1,5 @@
 {| {{table}}
-| align="center" style="background:#f0f0f0;"|'''Function'''
-| align="center" style="background:#f0f0f0;"|'''Description'''
-| align="center" style="background:#f0f0f0;"|'''Returns'''
+| Function||Description||Returns
 |-
 | out||Outputs the geometry into the specified adapter format. Available formats are wkt, wkb, json, kml, gpx,  google_geocode||String
 |-
