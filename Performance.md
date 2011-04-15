@@ -20,4 +20,4 @@ The results are number of seconds to complete the operation (lower is better). A
 
 ### Simple Polygon getBBox x3000
     Without Geos: 0.09908390045166 secs
-    Wit Geos:     0.05712819099426 secs
+    With Geos:    0.05712819099426 secs
