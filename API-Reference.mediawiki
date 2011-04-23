@@ -71,7 +71,6 @@ Geometries form the heart of the geoPHP library. Once you have loaded your data 
       - Point              
       - Collection
         - LineString
-          - LinearRing
         - MultiLineString
         - MultiPoint
         - MultiPolygon
@@ -120,6 +119,8 @@ Geometries form the heart of the geoPHP library. Once you have loaded your data 
 | isRing || Returns 1 (TRUE) if this Curve is closed() and this Curve isSimple(). || Boolean
 |-
 | isClosed || Returns 1 (TRUE) if this Curve is closed. StartPoint() == EndPoint(). || Boolean
+|-
+| getComponents || Get all sub-geometry components of the geometry || Array of geometries
 |-
 | numPoints || The number of Points in this LineString || Integer
 |-
