@@ -3,9 +3,10 @@
 geoPHP provides a static class that contains useful utility functions. All methods must be called statically.
 
 === Example ===
-<code>$geometry = geoPHP::load('MULTILINESTRING((10 10,20 20,10 40))','wkt');</code>
-
-<code>$reduced_geometry = geoPHP::reduce($geometry);</code>
+<pre>
+$geometry = geoPHP::load('MULTILINESTRING((10 10,20 20,10 40))','wkt');
+$reduced_geometry = geoPHP::reduce($geometry);
+</pre>
 
 === Static Methods ===
 
