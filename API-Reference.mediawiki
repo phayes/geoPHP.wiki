@@ -4,8 +4,7 @@ geoPHP provides a static class that contains useful utility functions. All metho
 
 === Example ===
 
-    $geometry = geoPHP::load('MULTILINESTRING((10 10,20 20,10 40))','wkt');
-    
+    $geometry = geoPHP::load('MULTILINESTRING((10 10,20 20,10 40))','wkt');<br/>
     $reduced_geometry = geoPHP::reduce($geometry);
 
 === Static Methods ===
