@@ -85,10 +85,10 @@ Geometries form the heart of the geoPHP library. Once you have loaded your data 
 </ul>
 === Example ===
 
-    $poly1 = $geoPHP::load('POLYGON((30 10,10 20,20 40,40 40,30 10))','wkt');
-    $poly2 = $geoPHP::load('POLYGON((35 10,10 20,15 40,45 45,35 10),(20 30, 35 35, 30 20, 20 30))','wkt');
-    $combined_poly = $poly1->union($poly2);
-    $kml = $combined_poly->out('kml');
+<pre>$poly1 = $geoPHP::load('POLYGON((30 10,10 20,20 40,40 40,30 10))','wkt');</pre>
+<pre>$poly2 = $geoPHP::load('POLYGON((35 10,10 20,15 40,45 45,35 10),(20 30, 35 35, 30 20, 20 30))','wkt');</pre>
+<pre>$combined_poly = $poly1->union($poly2);</pre>
+<pre>$kml = $combined_poly->out('kml');</pre>
 
 === Methods ===
 
