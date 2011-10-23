@@ -34,13 +34,16 @@ Adapters are responsible for getting data in and out of geoPHP Geometries. Gener
 
 === Class Hierarchy ===
 
-- GeoAdapter            Abtract Class
-  - WKT                 Enables reading and writing WKT (Well Known Text)
-  - WKB                 Enables reading and writing WKB (Well Known Binary). This is very fast.
-  - GeoJSON             Enables reading and writing GeoJSON
-  - KML                 Enables reading and writing KML (Google Earth)
-  - GoogleGeocode       Enables geocoding and reverse-geocoding via google geocoding API
-  - GPX                 Enables reading and writing GPX (from handheld GPS devices)
+<ul>
+<li>GeoAdapter            Abtract Class<ul>
+<li>WKT                 Enables reading and writing WKT (Well Known Text)</li>
+<li>WKB                 Enables reading and writing WKB (Well Known Binary). This is very fast.</li>
+<li>GeoJSON             Enables reading and writing GeoJSON</li>
+<li>KML                 Enables reading and writing KML (Google Earth)</li>
+<li>GoogleGeocode       Enables geocoding and reverse-geocoding via google geocoding API</li>
+<li>GPX                 Enables reading and writing GPX (from handheld GPS devices)</li>
+</ul></li>
+</ul>
 
 === Example ===
 
