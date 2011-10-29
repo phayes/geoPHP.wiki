@@ -24,6 +24,8 @@ To install GEOS with it's PHP extension, you need to compile it from source. Thi
  * <http://trac.osgeo.org/geos/wiki/BuildingOnUnixWithAutotools>
  * <http://trac.osgeo.org/geos/wiki/BuildingOnUnixWithCMake>
 
+MAMP users: See [[GEOS Installation on OSX with MAMP]] for special requirements.
+
 Performance Improvements
 ------------------------
 
