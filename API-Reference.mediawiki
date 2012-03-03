@@ -76,10 +76,10 @@ Geometries form the heart of the geoPHP library. Once you have loaded your data 
 <li>Point</li>             
 <li>Collection<ul>
 <li>LineString</li>
+<li>Polygon</li>
 <li>MultiLineString</li>
 <li>MultiPoint</li>
 <li>MultiPolygon</li>
-<li>Polygon</li>
 <li>GeometryCollection</li>
 </ul></li>
 </ul></li>
