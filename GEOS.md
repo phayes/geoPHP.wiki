@@ -2,7 +2,7 @@ GEOS (Geometry Engine - Open Source) is a C++ port of the Java Topology Suite (J
 
 When you install GEOS you also get some pretty awesome automatic performance improvements.
 
-You can learn more about GEOS on it's website at <http://trac.osgeo.org/geos>
+You can learn more about GEOS on its website at <http://trac.osgeo.org/geos>
 
 Integration
 -----------
