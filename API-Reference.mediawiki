@@ -154,6 +154,8 @@ Geometries form the heart of the geoPHP library. Once you have loaded your data 
 | asArray || Get the given geometry as an array of components (recursive) || Array
 |-
 | getGeoInterface || Get the geometryType and Coordinates as an array || Array
+| -
+| isEmpty || TRUE if this geometry contains no vertices || Boolean
 |-
 |}
 
@@ -219,7 +221,7 @@ The [[GEOS|GEOS-php extension]] needs to be installed for these functions to be 
 |-
 | union || Returns a geometric object that represents the Point set union of this geometric object with anotherGeometry. See http://en.wikipedia.org/wiki/Union_(set_theory) || Geometry
 |-
-| simplify || Simplify the geometry || Geometry
+| simplify || Simplifies the geometry according to the passed tolerance. All vertices in the simplified geometry will be within the tolerance distance of the original geometry. If too large a tolerance is passed, the result may be an empty geometry. || Geometry
 |-
 | disjoint || Returns 1 (TRUE) if this geometric object is “spatially disjoint” from another Geometry. || Boolean
 |-
@@ -259,8 +261,6 @@ These methods are part of the specification, but are not really supported by geo
 | is3D || returns FALSE. geoPHP does not support 3D geometries at the moment. || Boolean
 |-
 | isMeasured || returns FALSE. geoPHP does not yet support M values || Boolean
-|-
-| isEmpty || returns FALSE. geoPHP does not yet support empty geometries || Boolean
 |-
 | coordinateDimension || returns 2. geoPHP only supports 2-dimentional space || Integer
 |-
