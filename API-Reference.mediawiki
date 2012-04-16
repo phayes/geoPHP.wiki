@@ -154,7 +154,7 @@ Geometries form the heart of the geoPHP library. Once you have loaded your data 
 | asArray || Get the given geometry as an array of components (recursive) || Array
 |-
 | getGeoInterface || Get the geometryType and Coordinates as an array || Array
-| -
+|-
 | isEmpty || TRUE if this geometry contains no vertices || Boolean
 |-
 |}
