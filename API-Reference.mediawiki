@@ -115,6 +115,10 @@ Geometries form the heart of the geoPHP library. Once you have loaded your data 
 |-
 | length || The length of this Curve in its associated spatial reference. || Float
 |-
+| greatCircleLength || The length of this Curve on the earth, returns meters. || Float
+|-
+| haversineLength || The length of this Curve in degrees. || Float
+|-
 | y || The y-coordinate value for this Point. || Float
 |-
 | x || The x-coordinate value for this Point. || Float
