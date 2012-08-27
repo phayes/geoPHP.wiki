@@ -211,7 +211,7 @@ The [[GEOS|GEOS-php extension]] needs to be installed for these functions to be 
 |-
 | isSimple || Returns 1 (TRUE) if this geometry does not pass through the same point in space more than once || Boolean
 |-
-| project || Project the geometry from from one SRID to another || Geometry
+| project || Given a Point, Project the geometry from from one SRID to another || Geometry
 |-
 | buffer || Returns a geometric object that represents all Points whose distance from this geometric object is less than or equal to distance. Calculations are in the spatial reference system of this geometric object. Because of the limitations of linear interpolation, there will often be some relatively small error in this distance, but it should be near the resolution of the coordinates used. || Geometry
 |-
