@@ -13,7 +13,7 @@ You don't need to do anything special to integrate GEOS, just install it. Howeve
     // Put it back into a geoPHP geometry
     $geometry = geoPHP::geosToGeometry($geos_result);
 
-However, it's unlikely that you will need to do this since most methods are cleanly wrapped and can be called directly from a geoPHP geometry.
+However, it's unlikely that you will need to do this since most methods are cleanly wrapped and can be called directly from a geoPHP geometry. To get a list of all available methods see http://trac.osgeo.org/geos/browser/trunk/php/geos.c
 
 Installation
 ------------
