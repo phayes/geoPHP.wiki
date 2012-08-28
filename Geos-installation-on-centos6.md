@@ -8,13 +8,19 @@
     vi /etc/ld.so.conf
 
 Add the line:
+    
     /usr/local/lib
+    
 
 Save (ESC -> :x) 
 
 Run ldconfig:
+    
     /sbin/ldconfig
+    
 
 create a /etc/php.d/geos.ini file with the following content:
+    
     ; GEOS extension
     extension=geos.so
+    
