@@ -26,6 +26,8 @@ To install GEOS with it's PHP extension, you need to compile it from source. Thi
 
 MAMP users: See [[GEOS Installation on OSX with MAMP]] for special requirements.
 
+CentOS 6 users: See [[GEOS Installation on CentOS6]] for special instructions.
+
 Performance Improvements
 ------------------------
 
