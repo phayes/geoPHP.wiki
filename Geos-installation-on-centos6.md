@@ -1,7 +1,7 @@
     cd /usr/share
-    wget http://download.osgeo.org/geos/geos-3.3.2.tar.bz2
-    tar -xvjf geos-3.3.2.tar.bz2
-    cd geos-3.3.2
+    wget http://download.osgeo.org/geos/geos-3.3.6.tar.bz2  # Note this changes
+    tar -xvjf geos-3.3.6.tar.bz2
+    cd geos-3.3.6
     ./configure --enable-php && make clean && make
     make install
     ldconfig
