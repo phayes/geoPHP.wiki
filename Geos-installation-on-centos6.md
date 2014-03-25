@@ -1,3 +1,4 @@
+    sudo yum install php-devel
     cd /usr/share
     wget http://download.osgeo.org/geos/geos-3.3.6.tar.bz2  # Note this changes
     tar -xvjf geos-3.3.6.tar.bz2
