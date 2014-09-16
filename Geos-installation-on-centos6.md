@@ -4,9 +4,9 @@
     tar -xvjf geos-3.3.6.tar.bz2
     cd geos-3.3.6
     ./configure --enable-php && make clean && make
-    make install
-    ldconfig
-    vi /etc/ld.so.conf
+    sudo make install
+    sudo ldconfig
+    sudo vi /etc/ld.so.conf
 
 Add the line:
     
