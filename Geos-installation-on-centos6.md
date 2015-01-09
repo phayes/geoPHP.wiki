@@ -26,7 +26,8 @@ create a /etc/php.d/geos.ini file with the following content:
     extension=geos.so
     
 
-Troubleshooting
+## Troubleshooting
+
 If the compile fails with "g++ not found" or libtool gives an error, try running
     
     yum groupinstall 'Development Tools'
