@@ -1,9 +1,9 @@
     sudo yum install php-devel
     cd /usr/share
-    wget http://download.osgeo.org/geos/geos-3.3.6.tar.bz2  # Note this changes
-    tar -xvjf geos-3.3.6.tar.bz2
-    cd geos-3.3.6
-    ./configure --enable-php && make clean && make
+    sudo wget http://download.osgeo.org/geos/geos-3.3.9.tar.bz2  # Note this changes
+    sudo tar -xvjf geos-3.3.9.tar.bz2
+    cd geos-3.3.9
+    sudo ./configure --enable-php && sudo make clean && sudo make
     sudo make install
     sudo ldconfig
     sudo vi /etc/ld.so.conf
@@ -17,7 +17,7 @@ Save (ESC -> :x)
 
 Run ldconfig:
     
-    /sbin/ldconfig
+    sudo /sbin/ldconfig
     
 
 create a /etc/php.d/geos.ini file with the following content:
@@ -30,6 +30,6 @@ create a /etc/php.d/geos.ini file with the following content:
 
 If the compile fails with "g++ not found" or libtool gives an error, try running
     
-    yum groupinstall 'Development Tools'
+    sudo yum groupinstall 'Development Tools'
 
 Makes sure libraries and other stuff are there to compile.
