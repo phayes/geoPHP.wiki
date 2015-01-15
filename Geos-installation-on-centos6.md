@@ -25,6 +25,12 @@ create a /etc/php.d/geos.ini file with the following content:
     ; GEOS extension
     extension=geos.so
     
+Optional - Add extension to php.ini, usually under "Dynamic Extensions" add the following:
+
+    extension = "geos.so"
+
+example location with WHM would be "/usr/local/lib/php.ini"
+
 
 ## Troubleshooting
 
