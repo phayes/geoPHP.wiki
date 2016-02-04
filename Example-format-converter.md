@@ -74,11 +74,6 @@
 	  return $geom->out('georss');
 	}
 
-	function kml_to_address($kml) {
-	  $geom = geoPHP::load($kml,'kml');
-	  return $geom->out('google_geocode');
-	}
-
 	function gpx_to_wkt($gpx) {
 	  $geom = geoPHP::load($gpx,'gpx');
 	  return $geom->out('wkt');
