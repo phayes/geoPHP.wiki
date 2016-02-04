@@ -24,11 +24,6 @@
 	  return $geom->out('georss');
 	}
 	
-	function wkt_to_address($wkt) {
-	  $geom = geoPHP::load($wkt,'wkt');
-	  return $geom->out('google_geocode');
-	}
-
 	function json_to_wkt($json) {
 	  $geom = geoPHP::load($json,'json');
 	  return $geom->out('wkt');
